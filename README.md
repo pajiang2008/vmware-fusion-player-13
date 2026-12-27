@@ -62,3 +62,4 @@ Adopt the habit of taking a baseline snapshot before touching anything in a new 
 Vmware Fusion Player 13 is a product of VMware, now part of Broadcom. All trademarks belong to their respective owners. This page is an independent write-up and is not affiliated with or endorsed by the vendor.
 
 <!-- m:89616838d7 -->
+
